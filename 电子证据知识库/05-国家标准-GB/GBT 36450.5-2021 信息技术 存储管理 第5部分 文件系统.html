@@ -1653,7 +1653,7 @@ cessPoints的值。
 IN,OUT,REF,
 AccessPointPorts[]
 CIM_ServiceAccessPoints
-使用“授权子配置文件”显示这些访间权限(无
+使用“授权子配置文件”显示这些访问权限(无
 NULL allowed
 论是授予还是拒绝)。通过此参数授予的任何
 AccessPoints授予的访问权限也将通过 SA-
@@ -6296,7 +6296,7 @@ LocalFileSystem 的目录服务的ComputerSystem
 有条件的
 本地访问）
 lyAccessibleFileSystemSetting元素，每个元素定义了一个
-FileServer的本地访间
+FileServer的本地访问
 将一个LogicalFile(或者目录)关联到包含它的LocalFileSys
 10.7.5CIM_FileStorage
 必选的
@@ -6827,7 +6827,7 @@ FileServer与底层文件系统之间有传输通道时才会出现
 CachingOptions
 可选的
 (用毫秒表示)缓存
-枚举类型的数组指定了访间当前底层文件系统时，当前FileServer是否支持
+枚举类型的数组指定了访问当前底层文件系统时，当前FileServer是否支持
 BuffersSupport
 可选的
 缓冲区机制。如果支持，其他属性会建立这一级别的支持。如果属性为空或
@@ -6851,7 +6851,7 @@ WriteBufferSizeMax
 枚举类型的数组指定了当前FileServer向当前底层文件系统访问特定类型的
 对象时，是否支持属性的缓存。对象的类型和支持的参数由相关的队列属性
 AttributeCachingObjects,AttributeCachingTimeMin,AttributeCachingTimeMax 指
-定。文件系统包含的对象类型可以通过本地访间这些队列的某个条目获取。
+定。文件系统包含的对象类型可以通过本地访问这些队列的某个条目获取。
 数列 AttributeCaching 中的条目可以为“On”“Off”或者“Unknown”。这个特
 征的实现需要系统其他组件的支持，这样很可能就算设定为“On”，也不能够
 AttributeCaching
@@ -10863,7 +10863,7 @@ GoalSettings 方法，该方法将 SNIA_LocallyAccessi-
 bleFileSystemSetting 元素作为 EmbedddInstance 返
 pabilities
 回，该元素可用于使文件服务器ComputerSystem
-可以在本地访间文件系统(通过方法CresteFileSys-
+可以在本地访问文件系统(通过方法CresteFileSys-
 tem和ModifyFileSystem)。由于返回的 Embedde-
 dInstance 设置元素是 ScopedSetting 类的实例，因
 此在实例化时它应通过 ScopedSettingData 与 Com-
